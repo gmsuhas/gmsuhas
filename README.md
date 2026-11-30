@@ -3,8 +3,9 @@
 Senior manager of software development at Amazon, in Seattle. I lead teams
 that build AI, data, and observability platforms.
 
-**TLDR.** The repos pinned above are the small version of problems I keep
-meeting at work. Each one says what it will not do.
+**TLDR.** These are the small version of problems I keep meeting at work.
+GitHub shows six pins, so playyard is listed here and not pinned. Each one
+says what it will not do.
 
 | | Read it if | What you get |
 |---|---|---|
