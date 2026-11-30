@@ -3,8 +3,8 @@
 Senior manager of software development at Amazon, in Seattle. I lead teams
 that build AI, data, and observability platforms.
 
-**TLDR.** The six repos pinned above are the small version of problems I
-keep meeting at work. Each is Python, and each one says what it will not do.
+**TLDR.** The repos pinned above are the small version of problems I keep
+meeting at work. Each one says what it will not do.
 
 | | Read it if | What you get |
 |---|---|---|
@@ -14,5 +14,6 @@ keep meeting at work. Each is Python, and each one says what it will not do.
 | [playyard](https://github.com/gmsuhas/playyard) | a day disappears because nobody wrote it down | a day added up by where the time went |
 | [rehearse](https://github.com/gmsuhas/rehearse) | a timed-out write may already have succeeded | the state a retry leaves in a local AWS Emulator, and a broken path that fails |
 | [sentinel-contract](https://github.com/gmsuhas/sentinel-contract) | a restart is being treated as a recovery | `recovered`, `failed`, `incomplete`, `unsafe`, or `handover`, and missing evidence stays incomplete |
+| [attribute-promotion](https://github.com/gmsuhas/attribute-promotion) | an attribute column is added because the key is common | the query cost against the storage, and the case where the column loses |
 
 I am on [LinkedIn](https://www.linkedin.com/in/gmsuhas).
