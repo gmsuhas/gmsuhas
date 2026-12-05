@@ -4,7 +4,7 @@ Senior manager of software development at Amazon, in Seattle. I lead teams
 that build AI, data, and observability platforms.
 
 **TLDR.** These are the small version of problems I keep meeting at work.
-GitHub shows six pins, so playyard and keeper-budget are listed here and not pinned. Each one
+GitHub shows six pins, so playyard and attribute-promotion are listed here and not pinned. Each one
 says what it will not do.
 
 | | Read it if | What you get |
@@ -17,5 +17,7 @@ says what it will not do.
 | [sentinel-contract](https://github.com/gmsuhas/sentinel-contract) | a restart is being treated as a recovery | `recovered`, `failed`, `incomplete`, `unsafe`, or `handover`, and missing evidence stays incomplete |
 | [attribute-promotion](https://github.com/gmsuhas/attribute-promotion) | an attribute column is added because the key is common | the query cost against the storage, and the case where the column loses |
 | [keeper-budget](https://github.com/gmsuhas/keeper-budget) | a Keeper is sized by its steady state | the entries one insert keeps, and the burst that overruns them |
+
+The state of the Keeper work, including what is still open, is on the [project board](https://github.com/users/gmsuhas/projects/2).
 
 I am on [LinkedIn](https://www.linkedin.com/in/gmsuhas).
