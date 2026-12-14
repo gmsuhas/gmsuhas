@@ -4,7 +4,7 @@ Senior manager of software development at Amazon, in Seattle. I lead teams
 that build AI, data, and observability platforms.
 
 **TLDR.** These are the small version of problems I keep meeting at work.
-GitHub shows six pins, so playyard, attribute-promotion, suhas-payoff-rate and same-board are listed here and not pinned. Each one says what it will not do.
+GitHub shows six pins, so playyard, attribute-promotion, suhas-payoff-rate and one-statement are listed here and not pinned. Each one says what it will not do.
 
 | | Read it if | What you get |
 |---|---|---|
@@ -17,7 +17,7 @@ GitHub shows six pins, so playyard, attribute-promotion, suhas-payoff-rate and s
 | [attribute-promotion](https://github.com/gmsuhas/attribute-promotion) | an attribute column is added because the key is common | the query cost against the storage, and the case where the column loses |
 | [keeper-budget](https://github.com/gmsuhas/keeper-budget) | a Keeper is sized by its steady state | the entries one insert keeps, and the burst that overruns them |
 | [suhas-payoff-rate](https://github.com/gmsuhas/suhas-payoff-rate) | the inflation discount on a mortgage is quoted twice | the return that ties paying it off early, and the discount counted once |
-| [same-board](https://github.com/gmsuhas/same-board) | two groups each draw the service dashboard | the same four questions, written for both dashboards |
+| [one-statement](https://github.com/gmsuhas/one-statement) | two groups each draw the service dashboard | one statement of the four questions, written for both dashboards |
 
 The state of the Keeper work, including what is still open, is on the [project board](https://github.com/users/gmsuhas/projects/2).
 
