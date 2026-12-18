@@ -21,7 +21,7 @@ Each one says what it will not do.
 
 | | Read it if | What you get |
 |---|---|---|
-| [ami-age](https://github.com/gmsuhas/ami-age) | a patching report stays red no matter how fast the team moves | the age of a finding when the last node is fixed, and the step that makes it miss |
+| [ami-age](https://github.com/gmsuhas/ami-age) | a patching report stays red no matter how fast the team moves | which patching path a node should be on, and how old the finding is when the last node is done |
 | [one-statement](https://github.com/gmsuhas/one-statement) | two groups each draw the service dashboard | one statement of the four questions, written for both dashboards |
 | [playyard](https://github.com/gmsuhas/playyard) | a day disappears because nobody wrote it down | a day added up by where the time went |
 | [attribute-promotion](https://github.com/gmsuhas/attribute-promotion) | an attribute column is added because the key is common | the query cost against the storage, and the case where the column loses |
